@@ -1,63 +1,69 @@
 [
   {
+    "full_name": "cheaper-inference/OmniRoute",
+    "stargazers_count": 93424,
+    "open_issues_count": 1117,
+    "forks_count": 14783
+  },
+  {
     "full_name": "LadybirdBrowser/ladybird",
-    "stargazers_count": 70943,
-    "open_issues_count": 829,
-    "forks_count": 3429
+    "stargazers_count": 71312,
+    "open_issues_count": 868,
+    "forks_count": 3453
   },
   {
     "full_name": "Mesh-LLM/mesh-llm",
-    "stargazers_count": 4333,
-    "open_issues_count": 172,
-    "forks_count": 545
+    "stargazers_count": 4350,
+    "open_issues_count": 168,
+    "forks_count": 546
   },
   {
     "full_name": "Immortal-Protocols/lastbook",
-    "stargazers_count": 3253,
-    "open_issues_count": 228,
-    "forks_count": 418
+    "stargazers_count": 3278,
+    "open_issues_count": 244,
+    "forks_count": 420
   },
   {
     "full_name": "Infisical/infisical",
-    "stargazers_count": 33096,
-    "open_issues_count": 917,
-    "forks_count": 2919
+    "stargazers_count": 33660,
+    "open_issues_count": 923,
+    "forks_count": 2929
   },
   {
     "full_name": "oomol-lab/open-connector",
-    "stargazers_count": 6356,
-    "open_issues_count": 4,
-    "forks_count": 652
+    "stargazers_count": 6374,
+    "open_issues_count": 7,
+    "forks_count": 660
   },
   {
     "full_name": "supermemoryai/supermemory",
-    "stargazers_count": 32128,
-    "open_issues_count": 76,
-    "forks_count": 2815
+    "stargazers_count": 32166,
+    "open_issues_count": 71,
+    "forks_count": 2817
   },
   {
     "full_name": "PerkyZZ999/EmVB",
-    "stargazers_count": 42,
-    "open_issues_count": 0,
+    "stargazers_count": 44,
+    "open_issues_count": 7,
     "forks_count": 5
   },
   {
     "full_name": "vstorm-co/agenticos",
-    "stargazers_count": 988,
-    "open_issues_count": 96,
-    "forks_count": 218
+    "stargazers_count": 1010,
+    "open_issues_count": 129,
+    "forks_count": 224
   },
   {
     "full_name": "ModernRelay/omnigraph",
-    "stargazers_count": 3454,
-    "open_issues_count": 189,
-    "forks_count": 356
+    "stargazers_count": 3479,
+    "open_issues_count": 190,
+    "forks_count": 360
   },
   {
     "full_name": "t3dotgg/tstack",
-    "stargazers_count": 4583,
-    "open_issues_count": 25,
-    "forks_count": 380
+    "stargazers_count": 4621,
+    "open_issues_count": 27,
+    "forks_count": 385
   },
   {
     "full_name": "rinste/turbo-mlx",
@@ -67,33 +73,33 @@
   },
   {
     "full_name": "dograh-hq/dograh",
-    "stargazers_count": 6353,
-    "open_issues_count": 137,
-    "forks_count": 1657
+    "stargazers_count": 6381,
+    "open_issues_count": 140,
+    "forks_count": 1663
   },
   {
     "full_name": "steipete/CodexBar",
-    "stargazers_count": 23629,
-    "open_issues_count": 172,
-    "forks_count": 2308
+    "stargazers_count": 23676,
+    "open_issues_count": 108,
+    "forks_count": 2318
   },
   {
     "full_name": "mksglu/context-mode",
-    "stargazers_count": 35038,
-    "open_issues_count": 9,
-    "forks_count": 2422
+    "stargazers_count": 35878,
+    "open_issues_count": 13,
+    "forks_count": 2452
   },
   {
     "full_name": "The-PR-Agent/pr-agent",
-    "stargazers_count": 16941,
-    "open_issues_count": 106,
-    "forks_count": 2289
+    "stargazers_count": 17005,
+    "open_issues_count": 123,
+    "forks_count": 2294
   },
   {
     "full_name": "microsoft/TokenEconomizer",
-    "stargazers_count": 8454,
-    "open_issues_count": 42,
-    "forks_count": 611
+    "stargazers_count": 8706,
+    "open_issues_count": 44,
+    "forks_count": 628
   },
   {
     "full_name": "dedene/omacy",
@@ -103,27 +109,27 @@
   },
   {
     "full_name": "anomalyco/hex",
-    "stargazers_count": 9909,
-    "open_issues_count": 556,
-    "forks_count": 731
+    "stargazers_count": 10273,
+    "open_issues_count": 616,
+    "forks_count": 766
   },
   {
     "full_name": "stackblitz-labs/bolt.diy",
-    "stargazers_count": 20190,
-    "open_issues_count": 5,
-    "forks_count": 10639
+    "stargazers_count": 20206,
+    "open_issues_count": 6,
+    "forks_count": 10638
   },
   {
     "full_name": "oblien/openship",
-    "stargazers_count": 15500,
-    "open_issues_count": 186,
-    "forks_count": 1422
+    "stargazers_count": 15525,
+    "open_issues_count": 191,
+    "forks_count": 1423
   },
   {
     "full_name": "deepseek-ai/dsh-superagent-prototype",
-    "stargazers_count": 25274,
+    "stargazers_count": 25393,
     "open_issues_count": 0,
-    "forks_count": 3203
+    "forks_count": 3220
   },
   {
     "full_name": "dougliell/Cheapsfield",
@@ -133,21 +139,21 @@
   },
   {
     "full_name": "google/elephant-goldfish-model",
-    "stargazers_count": 25842,
-    "open_issues_count": 162,
-    "forks_count": 1928
+    "stargazers_count": 26607,
+    "open_issues_count": 121,
+    "forks_count": 1979
   },
   {
     "full_name": "different-ai/openwork",
-    "stargazers_count": 24717,
-    "open_issues_count": 416,
-    "forks_count": 2519
+    "stargazers_count": 24748,
+    "open_issues_count": 440,
+    "forks_count": 2527
   },
   {
     "full_name": "Pomerado/pomerado",
-    "stargazers_count": 1858,
+    "stargazers_count": 1864,
     "open_issues_count": 84,
-    "forks_count": 166
+    "forks_count": 169
   },
   {
     "full_name": "coda0HQ/open-artifacts",
@@ -157,26 +163,20 @@
   },
   {
     "full_name": "plannotator/artifact-server",
-    "stargazers_count": 337,
-    "open_issues_count": 21,
-    "forks_count": 52
+    "stargazers_count": 357,
+    "open_issues_count": 20,
+    "forks_count": 55
   },
   {
     "full_name": "nightly-labs/openbot",
-    "stargazers_count": 15118,
-    "open_issues_count": 9160,
-    "forks_count": 1465
+    "stargazers_count": 16077,
+    "open_issues_count": 10307,
+    "forks_count": 1570
   },
   {
     "full_name": "multica-ai/andrej-karpathy-skills",
-    "stargazers_count": 239225,
-    "open_issues_count": 139,
-    "forks_count": 23762
-  },
-  {
-    "full_name": "miantiao-me/Sink",
-    "stargazers_count": 7321,
-    "open_issues_count": 1,
-    "forks_count": 5464
+    "stargazers_count": 239946,
+    "open_issues_count": 140,
+    "forks_count": 23828
   }
 ]
